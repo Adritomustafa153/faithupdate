@@ -1,0 +1,35 @@
+⚠️ Blocked request at 2025-06-25 09:17:45
+Method: POST
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 Edg/137.0.0.0
+Referer: http://127.0.0.1/faithtrip/accounts/invoice_cart2.php
+----------------------
+⚠️ Blocked request at 2025-06-25 09:37:57
+Method: POST
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 Edg/137.0.0.0
+Referer: http://127.0.0.1/faithtrip/accounts/invoice_cart2.php
+----------------------
+⚠️ Blocked request at 2025-06-25 11:41:24
+Method: POST
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 Edg/137.0.0.0
+Referer: http://127.0.0.1/faithtrip/accounts/invoice_cart2.php
+----------------------
+⚠️ Blocked request at 2025-06-25 19:33:13
+Method: POST
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 Edg/137.0.0.0
+Referer: http://127.0.0.1/faithtrip/accounts/invoice_cart2.php
+----------------------
+⚠️ Blocked request at 2025-06-25 19:36:02
+Method: POST
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 Edg/137.0.0.0
+Referer: http://127.0.0.1/faithtrip/accounts/invoice_cart2.php
+----------------------
+⚠️ Blocked request at 2025-06-25 19:40:56
+Method: POST
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 Edg/137.0.0.0
+Referer: http://127.0.0.1/faithtrip/accounts/invoice_cart2.php
+----------------------
+⚠️ Blocked request at 2025-06-25 19:50:45
+Method: POST
+User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 Edg/137.0.0.0
+Referer: http://127.0.0.1/faithtrip/accounts/invoice_cart2.php
+----------------------
